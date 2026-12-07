@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="main.js"></script>
+    <div class="nut">
+        <button>
+            <a href="#hop" onclick="moDangNhap()">Đăng nhập</a>
+        </button>
+    </div>
+    
+    <div id="hop">
+        <a id="lop-phu" href="#" onclick="dongDangNhap()"></a>
+        <div class="dang-nhap">
+            <a class="dong" href="#" onclick="dongDangNhap()">×</a>
+            <span>Đăng nhập</span>
+            <input placeholder="Tên đăng nhập" type="text">
+            <input placeholder="Mật khẩu" type="password" id="matKhau">
+            <p id="thongBao"></p>
+            <button onclick="kiemTra()">
+                <p>Đăng nhập</p>
+            </button>
+        </div>
+    </div>
+</body>
+</html>
